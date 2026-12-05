@@ -1,0 +1,23 @@
+# Crontab cho Azure VPS (movie-booking-vps - Ubuntu 22.04, 1GB RAM)
+# Chay bang gio Viet Nam (CRON_TZ=Asia/Ho_Chi_Minh), chay xong thoat ngay -> 0 MB RAM thuong truc!
+# Thay /home/ubuntu/vietalley-food-system bang duong dan thuc te tren VPS cua ban.
+
+CRON_TZ=Asia/Ho_Chi_Minh
+
+# 1. Nhan nut Duyet 1-cham Telegram moi 2 phut
+*/2 * * * * cd /home/ubuntu/vietalley-food-system && .venv/bin/python apps/worker/telegram_approver.py >> /tmp/vf_approver.log 2>&1
+
+# 2. Dang bai 3 khung gio vang (11:30, 17:15, 20:30) + kiem tra hang doi moi 15 phut
+*/15 * * * * cd /home/ubuntu/vietalley-food-system && .venv/bin/python apps/worker/run_scheduler.py --mode social >> /tmp/vf_social.log 2>&1
+
+# 3. Gui gian cach Email B2B Pre-order Qua Tet trong gio hanh chinh (5 email/dot x 5 dot = 25 email/ngay)
+10 9,10,14,15,16 * * 1-6 cd /home/ubuntu/vietalley-food-system && .venv/bin/python apps/worker/run_scheduler.py --mode b2b_email --limit 5 >> /tmp/vf_b2b_email.log 2>&1
+
+# 4. Gui 5 the chao Zalo B2B 1-cham vao Telegram luc 17:10 hang ngay
+10 17 * * 1-6 cd /home/ubuntu/vietalley-food-system && .venv/bin/python apps/worker/run_scheduler.py --mode b2b_zalo --limit 5 >> /tmp/vf_b2b_zalo.log 2>&1
+
+# 5. Quet Trend sang 07:00 VN
+0 7 * * * cd /home/ubuntu/vietalley-food-system && .venv/bin/python apps/worker/trend_and_analytics.py --mode trends >> /tmp/vf_trends.log 2>&1
+
+# 6. Tong hop Analytics thuc te 23:00 VN
+0 23 * * * cd /home/ubuntu/vietalley-food-system && .venv/bin/python apps/worker/trend_and_analytics.py --mode analytics >> /tmp/vf_analytics.log 2>&1

@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --surface: #f3f8f5;
+  --surface-elevated: #ffffff;
+  --surface-tint: #e3f0e8;
+  --ink: #0d241c;
+  --ink-muted: #3d5b50;
+  --accent: #d94326;
+  --accent-hover: #bb341a;
+  --botanical: #14634a;
+  --botanical-soft: #d7ece0;
+  --coral-soft: #fde9e4;
+  --border: #cde0d5;
+  --shadow-tint: rgba(13, 36, 28, 0.08);
+}
+
+[data-theme="dark"] {
+  --surface: #071913;
+  --surface-elevated: #0e271f;
+  --surface-tint: #133429;
+  --ink: #f0f7f4;
+  --ink-muted: #9ebcb0;
+  --accent: #ee5739;
+  --accent-hover: #d94326;
+  --botanical: #32b386;
+  --botanical-soft: #113a2d;
+  --coral-soft: #311a16;
+  --border: #1d4337;
+  --shadow-tint: rgba(0, 0, 0, 0.42);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-be-vietnam), system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-num {
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Honest web glassmorphism approximation with reduced-transparency fallback */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.78),
+    rgba(243, 248, 245, 0.62)
+  );
+  border: 1px solid rgba(20, 99, 74, 0.16);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    0 20px 44px -16px var(--shadow-tint);
+}
+
+[data-theme="dark"] .glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(18, 48, 38, 0.78),
+    rgba(10, 29, 23, 0.68)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 20px 44px -16px rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-panel {
+    background: var(--surface-elevated);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

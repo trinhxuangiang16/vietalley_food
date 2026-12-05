@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+
+# Environment & Secrets
+.env
+.env.local
+apps/web/.env.local
+apps/web/.local-dev-store.json
+apps/worker/.env
+
+# Generated local artifacts
+automation/output/*.mp4
+automation/output/*.mp3
+*.log
+.DS_Store

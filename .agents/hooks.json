@@ -1,0 +1,10 @@
+{
+  "hooks": [
+    {
+      "event": "before_sync_batch",
+      "description": "Chặn đẩy dữ liệu lên Azure MySQL nếu lô bài viết hoặc email chưa vượt qua content_linter.py",
+      "command": "python automation/content_linter.py",
+      "fail_on_nonzero": true
+    }
+  ]
+}

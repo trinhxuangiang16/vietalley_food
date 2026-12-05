@@ -1,0 +1,86 @@
+{
+  "brand": {
+    "web_display_name": "VietAlley Food - Nguồn sản phẩm từ HTX Sinh Kế Vĩnh Thuận",
+    "short_brand_name": "VietAlley Food",
+    "producer_name": "Hợp Tác Xã Sinh Kế Vĩnh Thuận",
+    "producer_short_name": "HTX Sinh Kế Vĩnh Thuận",
+    "social_channel_name": "Nhà bên ăn gì ta?",
+    "domain": "vietalleyfood.trinhxuangiang.me",
+    "email_order": "donhang@vietalleyfood.trinhxuangiang.me",
+    "email_b2b": "quatet@vietalleyfood.trinhxuangiang.me",
+    "admin_notify_email": "nhabenangita@gmail.com",
+    "zalo_phone": "0847557925",
+    "zalo_url": "https://zalo.me/0847557925",
+    "telegram_owner_handle": "@Chunjiang97"
+  },
+  "origin": {
+    "shrimp_species": "Tôm thẻ",
+    "region": "Vĩnh Thuận, Kiên Giang",
+    "strict_forbidden_terms": [
+      "Cà Mau",
+      "cà mau",
+      "Ca Mau",
+      "Đất Mũi",
+      "đất mũi",
+      "tôm đất",
+      "Tôm đất",
+      "tom dat"
+    ]
+  },
+  "product_truth": {
+    "min_order_weight_grams": 500,
+    "packaging": "Hộp quà đẹp 500g đi kèm 1 gói dùng thử miễn phí vài con đóng riêng bên ngoài để khách kiểm tra khẩu vị trước khi biếu tặng mà không cần khui hộp chính.",
+    "free_sample_included": true,
+    "preservatives": false,
+    "made_to_order": true,
+    "production_lead_time_days_min": 4,
+    "production_lead_time_days_max": 6,
+    "production_weather_note": "Đóng gói và gửi hàng trong vòng 4-6 ngày (trừ mùa mưa vì tôm phơi nắng tự nhiên).",
+    "storage_instructions": "Hàng tươi mới không chất bảo quản nên cần dùng sớm. Mua về có thể biếu tặng ngay hoặc bảo quản trong ngăn mát tủ lạnh.",
+    "tet_extra_dry_option": "Khách mua làm quà biếu Tết có thể yêu cầu phơi khô ráo hơn một chút để bảo quản lâu hơn, lưu ý trung thực là con tôm sẽ cứng hơn so với độ tươi dẻo tiêu chuẩn.",
+    "flavors": [
+      {
+        "id": "natural",
+        "name": "Vị Tự Nhiên",
+        "ingredients": "100% tôm thẻ Vĩnh Thuận, hoàn toàn không thêm gia vị."
+      },
+      {
+        "id": "savory",
+        "name": "Vị Muối - Bột Ngọt",
+        "ingredients": "Tôm thẻ Vĩnh Thuận có thêm muối và một chút bột ngọt để làm dịu độ đắng chát của muối, vị hài hòa dễ ăn."
+      }
+    ]
+  },
+  "shipping_and_payment": {
+    "freeship_all_orders": true,
+    "carriers": [
+      {
+        "id": "cod_courier",
+        "name": "Giao hàng Ship COD tận nơi",
+        "eta": "Nhận hàng từ trong ngày đến dưới 2 ngày sau khi gửi đi"
+      },
+      {
+        "id": "phuong_trang",
+        "name": "Giao hàng Phương Trang",
+        "eta": "Nhận hàng từ trong ngày đến dưới 2 ngày sau khi gửi đi"
+      }
+    ],
+    "payment_rules": {
+      "threshold_vnd": 1000000,
+      "under_threshold_options": ["DEPOSIT_100K", "FULL_100"],
+      "under_threshold_deposit_vnd": 100000,
+      "over_or_equal_threshold_options": ["DEPOSIT_50PCT", "FULL_100"],
+      "over_or_equal_threshold_deposit_ratio": 0.5,
+      "gateway_primary": "PayOS",
+      "immutable_after_payment": true,
+      "login_required_to_order": true
+    }
+  },
+  "certifications_and_claims": {
+    "has_ocop_certificate": false,
+    "has_vat_red_invoice": false,
+    "has_export_certificate": false,
+    "wholesale_stock_enabled": false,
+    "b2b_mode": "Pre-order Quà Tết Doanh nghiệp / Công đoàn (chốt lịch trước để HTX làm mẻ tôm mới giao đúng ngày tặng, không bán sỉ gửi kho lâu ngày)."
+  }
+}

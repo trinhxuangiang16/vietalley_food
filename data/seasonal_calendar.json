@@ -1,0 +1,54 @@
+{
+  "tet_lunar_new_year_date": "2027-02-06",
+  "production_buffer_days": 6,
+  "shipping_buffer_days": 2,
+  "phases": [
+    {
+      "id": "phase_1_b2b_early",
+      "name": "Khởi động & Chào Pre-order Quà Tết Doanh nghiệp",
+      "days_before_tet_min": 45,
+      "days_before_tet_max": 90,
+      "focus_angles": [
+        "USP hộp quà 500g tặng kèm gói ăn thử miễn phí trước khi biếu",
+        "Giới thiệu nguồn gốc thật HTX Sinh Kế Vĩnh Thuận (Kiên Giang)",
+        "Chào lịch đặt trước Quà Tết công ty / công đoàn để làm mẻ mới"
+      ]
+    },
+    {
+      "id": "phase_2_gift_peak",
+      "name": "Cao điểm Quà Biếu Tết cá nhân & gia đình",
+      "days_before_tet_min": 15,
+      "days_before_tet_max": 44,
+      "focus_angles": [
+        "Nhắc đặt sớm trước 4-6 ngày làm mẻ tôm mới (trừ mùa mưa)",
+        "Tùy chọn phơi khô kỹ hơn cho quà biếu đi xa (ghi rõ tôm cứng hơn nhẹ)",
+        "Freeship toàn quốc qua Ship COD hoặc Phương Trang (nhận trong ngày đến < 2 ngày)"
+      ]
+    },
+    {
+      "id": "phase_3_last_call",
+      "name": "Chốt sổ mẻ cuối trước lịch nghỉ vận chuyển Tết",
+      "days_before_tet_min": 5,
+      "days_before_tet_max": 14,
+      "focus_angles": [
+        "Thông báo hạn chót nhận đơn mẻ tôm cuối kịp giao Phương Trang / COD trước Tết",
+        "Món ngon ngày Tết dễ làm từ tôm thẻ khô Vĩnh Thuận (củ kiệu, gỏi xoài)"
+      ]
+    },
+    {
+      "id": "phase_4_post_tet",
+      "name": "Sau Tết - Bữa cơm gia đình & Món ngon mỗi ngày",
+      "days_before_tet_min": -300,
+      "days_before_tet_max": 4,
+      "focus_angles": [
+        "Kênh Nhà bên ăn gì ta?: Công thức cơm nhà nhanh gọn với tôm thẻ vị tự nhiên và vị muối dịu",
+        "Hàng tươi mới không chất bảo quản, có đơn mới làm trong 4-6 ngày"
+      ]
+    }
+  ],
+  "golden_slots_vn": [
+    { "slot": "11:30", "audience": "Dân văn phòng & nội trợ nghỉ trưa", "angle": "Món ngon ăn liền & 2 lựa chọn vị" },
+    { "slot": "17:15", "audience": "Tan tầm chuẩn bị bữa tối", "angle": "Chứng minh hàng tươi mới 4-6 ngày, 0 chất bảo quản" },
+    { "slot": "20:30", "audience": "Giờ vàng mua sắm tối", "angle": "Hộp quà Tết 500g kèm gói ăn thử miễn phí & đặt sớm" }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "batch_code": "BATCH_20261206_W1",
+  "brand_channel": "food_vn",
+  "summary_text": "Lo mau tuan dau tien thang 12 cho kenh Nha ben an gi ta? (VietAlley Food - HTX Sinh Ke Vinh Thuan): 3 khung gio vang + 1 mau Pre-order B2B Qua Tet.",
+  "posts": [
+    {
+      "channel": "fb_page",
+      "delivery_mode": "auto_api",
+      "audience_segment": "retail_family",
+      "format_type": "image_carousel",
+      "scheduled_at": "2026-12-06 11:30:00",
+      "title": "Trưa nay nhà bên ăn gì ta? Canh bầu nấu tôm thẻ khô Vĩnh Thuận",
+      "body_text": "Mỗi lần bận không kịp đi chợ, nhà mình hay nấu nồi canh bầu với một nắm tôm thẻ khô Vĩnh Thuận (Kiên Giang) vị tự nhiên không gia vị. Tôm là hàng tươi mới có đơn HTX mới làm trong 4-6 ngày (trừ mùa mưa), hoàn toàn không chất bảo quản nên nấu lên nước canh ngọt thanh tự nhiên. Hộp 500g giá 450.000đ, luôn tặng kèm gói dùng thử miễn phí vài con đóng riêng và Freeship mọi đơn.",
+      "first_comment_text": "Đặt hộp 500g kèm gói ăn thử miễn phí (Freeship Ship COD hoặc Phương Trang): https://vietalleyfood.trinhxuangiang.me/dat-hang?utm_source=fb_page&utm_campaign=slot_1130_trua",
+      "media_url": "https://vietalleyfood.trinhxuangiang.me/images/hero-shrimp-natural.jpg",
+      "utm_campaign": "slot_1130_trua"
+    },
+    {
+      "channel": "fb_group_mobile",
+      "delivery_mode": "telegram_mobile",
+      "audience_segment": "tet_gift",
+      "format_type": "status_group",
+      "scheduled_at": "2026-12-06 17:15:00",
+      "title": "Chia sẻ cách chọn quà biếu Tết không lo lệch khẩu vị",
+      "body_text": "Năm nào đi mua đặc sản biếu ba mẹ với họ hàng mình cũng ngại nhất cảnh không dám mở hộp quà ra nếm thử trước, tới lúc tặng mà không hợp vị thì áy náy lắm. Mẻ tôm thẻ khô vùng Vĩnh Thuận (Kiên Giang) của HTX Sinh Kế Vĩnh Thuận có cách làm rất tinh tế: mỗi hộp quà đẹp 500g đều kèm riêng một gói dùng thử vài con bên ngoài. Mình ăn thử thấy vị tự nhiên ngọt thịt hoặc bản muối dịu hài hòa rồi mới yên tâm mang tặng. Ai cần xem chi tiết hai dòng vị hoặc đặt trước mẻ mới 4-6 ngày cứ nhắn mình chia sẻ thêm nhé.",
+      "first_comment_text": "",
+      "media_url": "https://vietalleyfood.trinhxuangiang.me/images/hero-tet-giftbox.jpg",
+      "target_group_urls": [
+        "https://www.facebook.com/groups/example-cho-cu-dan",
+        "https://www.facebook.com/groups/example-yeu-bep"
+      ],
+      "utm_campaign": "slot_1715_group"
+    },
+    {
+      "channel": "tiktok_mobile",
+      "delivery_mode": "telegram_mobile",
+      "audience_segment": "tet_gift",
+      "format_type": "video_9_16",
+      "scheduled_at": "2026-12-06 20:30:00",
+      "title": "Nhà bên ăn gì ta? Bóc hộp quà Tết 500g tặng kèm gói ăn thử riêng",
+      "body_text": "Nhà bên ăn gì ta? Mua tôm khô biếu Tết mà sợ không hợp khẩu vị người nhà thì xem ngay hộp 500g của HTX Sinh Kế Vĩnh Thuận (Kiên Giang) nhé. Mỗi hộp đều tặng kèm 1 gói dùng thử vài con đóng riêng bên ngoài để bạn nếm trước khi tặng. Hàng tôm thẻ tươi mới có đơn mới làm trong 4-6 ngày trừ mùa mưa, không chất bảo quản. Có hai vị rõ ràng là Tự nhiên không gia vị và Muối bột ngọt dịu chát. Nếu gửi tặng Tết đi xa bạn có thể chọn phơi khô kỹ hơn một chút, lưu ý là tôm sẽ cứng hơn bản tươi dẻo. Freeship mọi đơn qua Ship COD hoặc Phương Trang nhận dưới 2 ngày, bấm giỏ hàng hoặc vào VietAlley Food đặt sớm nhé.",
+      "first_comment_text": "",
+      "media_url": "https://vietalleyfood.trinhxuangiang.me/images/hero-tet-giftbox.jpg",
+      "utm_campaign": "slot_2030_tiktok"
+    }
+  ],
+  "b2b_leads": [
+    {
+      "company_name": "Công ty TNHH Minh Khang Logistics",
+      "segment": "corporate_hr",
+      "province_city": "TP.HCM",
+      "public_email": "hr@example-company.vn",
+      "public_zalo_phone": "0900000001",
+      "source_url": "https://example-company.vn/lien-he",
+      "personalized_subject": "Đề xuất hộp quà Tết tôm thẻ mới Vĩnh Thuận cho Minh Khang",
+      "personalized_email_body": "Chào Anh/Chị phòng Hành chính Nhân sự Công ty Minh Khang Logistics,\n\nEm là Giang từ VietAlley Food, đơn vị phân phối trực tiếp tôm thẻ khô vùng Vĩnh Thuận, Kiên Giang từ Hợp Tác Xã Sinh Kế Vĩnh Thuận.\n\nDịp Tết sắp tới, nếu quý công ty đang tìm món quà biếu mộc mạc và tươi mới cho nhân sự hoặc đối tác, HTX có nhận đặt lịch trước (Pre-order) để làm mẻ tôm thẻ mới tinh trong 4-6 ngày đúng lịch trao quà, không chất bảo quản. Mỗi hộp quà đẹp 500g (giá 480.000đ cho bản phơi khô kỹ) đều tặng kèm gói ăn thử miễn phí đóng riêng và Freeship giao Phương Trang hoặc tận nơi.\n\nAnh/Chị có thể xem thông tin và đăng ký nhận hộp mẫu nếm thử tại: https://vietalleyfood.trinhxuangiang.me/qua-tet-doanh-nghiep\n\nNếu không có nhu cầu nhận thêm thông tin, Anh/Chị vui lòng bấm hủy nhận tin tại: {{unsubscribe_url}}\nTrân trọng,\nVietAlley Food - HTX Sinh Kế Vĩnh Thuận",
+      "personalized_zalo_message": "Chào Anh/Chị bên Minh Khang Logistics, em bên VietAlley Food (nguồn tôm thẻ HTX Sinh Kế Vĩnh Thuận, Kiên Giang). Dịp Tết này bên em nhận đặt trước làm mẻ tôm thẻ khô mới tinh (0 chất bảo quản), mỗi hộp quà 500g đều kèm gói ăn thử riêng và Freeship. Em gửi Anh/Chị xem qua trang thông tin quà Tết doanh nghiệp: https://vietalleyfood.trinhxuangiang.me/qua-tet-doanh-nghiep"
+    }
+  ]
+}

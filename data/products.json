@@ -1,0 +1,100 @@
+{
+  "currency": "VND",
+  "price_status": "configurable_placeholder",
+  "price_note": "Cập nhật giá chính thức tại đây một lần duy nhất để đồng bộ toàn bộ Web, AI Messenger, Linter và Email.",
+  "deposit_policy": {
+    "threshold_vnd": 1000000,
+    "under_threshold_deposit_vnd": 100000,
+    "over_or_equal_threshold_ratio": 0.5
+  },
+  "editions": [
+    {
+      "id": "natural-500g",
+      "sku": "VT-NAT-500",
+      "name": "Tôm Thẻ Khô Vị Tự Nhiên",
+      "hero_line1": "TÔM THẺ",
+      "hero_line2": "TỰ NHIÊN",
+      "watermark": "TỰ NHIÊN",
+      "tagline": "Không gia vị, giữ trọn vị ngọt nguyên bản tôm thẻ Vĩnh Thuận.",
+      "weight_grams": 500,
+      "unit_label": "Hộp quà 500g + gói ăn thử miễn phí",
+      "price_vnd": 450000,
+      "flavor_id": "natural",
+      "default_dryness": "standard",
+      "image": "/images/hero-shrimp-natural.jpg",
+      "cutout_image": "/images/hero-shrimp-natural-cutout.png",
+      "theme": {
+        "stage_key": "botanical",
+        "accent_label": "0 gia vị - Ngọt thanh"
+      }
+    },
+    {
+      "id": "savory-500g",
+      "sku": "VT-SAV-500",
+      "name": "Tôm Thẻ Khô Vị Muối Dịu",
+      "hero_line1": "TÔM THẺ",
+      "hero_line2": "MUỐI DỊU",
+      "watermark": "ĐẬM ĐÀ",
+      "tagline": "Thêm muối và chút bột ngọt dịu độ đắng chát, bắt cơm ngày thường.",
+      "weight_grams": 500,
+      "unit_label": "Hộp quà 500g + gói ăn thử miễn phí",
+      "price_vnd": 450000,
+      "flavor_id": "savory",
+      "default_dryness": "standard",
+      "image": "/images/hero-shrimp-savory.jpg",
+      "cutout_image": "/images/hero-shrimp-savory-cutout.png",
+      "theme": {
+        "stage_key": "coral",
+        "accent_label": "Muối + bột ngọt dịu vị"
+      }
+    },
+    {
+      "id": "tet-gift-500g",
+      "sku": "VT-TET-500",
+      "name": "Hộp Quà Tết Phơi Khô Kỹ",
+      "hero_line1": "HỘP QUÀ",
+      "hero_line2": "TẾT 500G",
+      "watermark": "QUÀ TẾT",
+      "tagline": "Phơi ráo hơn để biếu Tết bảo quản lâu, kèm gói ăn thử riêng biệt.",
+      "weight_grams": 500,
+      "unit_label": "Hộp quà Tết 500g + gói ăn thử miễn phí",
+      "price_vnd": 480000,
+      "flavor_id": "natural",
+      "default_dryness": "extra_dry",
+      "image": "/images/hero-tet-giftbox.jpg",
+      "cutout_image": "/images/hero-tet-giftbox-cutout.png",
+      "theme": {
+        "stage_key": "festive",
+        "accent_label": "Phơi khô hơn - Cứng hơn nhẹ"
+      }
+    }
+  ],
+  "dryness_options": [
+    {
+      "id": "standard",
+      "name": "Tươi dẻo tiêu chuẩn",
+      "description": "Mềm ngọt tự nhiên, thích hợp ăn ngay hoặc biếu tặng gần, bảo quản ngăn mát tủ lạnh.",
+      "surcharge_vnd": 0
+    },
+    {
+      "id": "extra_dry",
+      "name": "Phơi khô kỹ hơn (quà Tết)",
+      "description": "Phơi ráo hơn để giữ lâu hơn dịp Tết. Lưu ý: con tôm sẽ cứng hơn bản tiêu chuẩn.",
+      "surcharge_vnd": 0
+    }
+  ],
+  "shipping_options": [
+    {
+      "id": "cod_courier",
+      "name": "Giao hàng Ship COD tận nơi",
+      "fee_vnd": 0,
+      "eta": "Trong ngày đến dưới 2 ngày sau khi gửi"
+    },
+    {
+      "id": "phuong_trang",
+      "name": "Giao hàng Phương Trang",
+      "fee_vnd": 0,
+      "eta": "Trong ngày đến dưới 2 ngày sau khi gửi"
+    }
+  ]
+}
